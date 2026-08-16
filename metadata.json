@@ -1,0 +1,6 @@
+{
+  "name": "Pulse VPN",
+  "description": "Fast, secure, and encrypted VPN proxy with global server network, real-time speed diagnostics, kill switch, split tunneling, and privacy tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
